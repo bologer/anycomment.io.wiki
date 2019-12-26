@@ -1,6 +1,6 @@
-## Top Navigation
+## Navigation
 
-### Add New Tab 
+### Add New Tab (Top Navigation)
 
 You may use `anycomment/admin/tabs` filter to add new tab into the list. 
 
@@ -16,6 +16,23 @@ add_filter('anycomment/admin/tabs', function ($tabs, $active_tab) {
     ];
 
     return $tabs;
+}, 11, 2);
+```
+
+## Tour
+
+Tour allows you to add guide steps for showing certain parts on the page. It is useful as introduction guide. 
+
+AnyComment is using [Intro.js](https://github.com/usablica/intro.js/) for this. 
+
+```php
+add_filter('anycomment/admin/tour-steps', function ($steps) {
+    $steps['some-tab-name'][] = [
+        'element' => '#some-id', //alternatively you can use class name
+        'intro' => 'Some text to be displayed at this step',
+    ];
+
+    return $steps;
 }, 11, 2);
 ```
 
