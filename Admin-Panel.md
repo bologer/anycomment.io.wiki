@@ -21,7 +21,7 @@ add_filter('anycomment/admin/tabs', function ($tabs, $active_tab) {
 
 ## Options 
 
-AnyComment is using [Woption microframework](https://github.com/bologer/Woption/) to build options. 
+AnyComment is using [Woption microframework](https://github.com/bologer/Woption/) to manage options. 
 
 You can read more about it in their [Wiki page](https://github.com/bologer/Woption/wiki).
 
