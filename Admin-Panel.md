@@ -4,7 +4,7 @@
 
 You may use `anycomment/admin/tabs` filter to add new tab into the list. 
 
-Here is an example taken from AnyComment Analytics plugin:
+Here is an example taken from [AnyComment Analytics](https://github.com/bologer/anycomment-analytics) plugin:
 
 
 ```php
