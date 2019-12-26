@@ -23,7 +23,9 @@ add_filter('anycomment/admin/tabs', function ($tabs, $active_tab) {
 
 Tour allows you to add guide steps for showing certain parts on the page. It is useful as introduction guide. 
 
-AnyComment is using [Intro.js](https://github.com/usablica/intro.js/) for this. 
+AnyComment is using [Intro.js](https://github.com/usablica/intro.js/) for this.
+
+You may use `anycomment/admin/tour-steps` filter to add new rules for the tour on certain pages or apply changes to existing list.
 
 ```php
 add_filter('anycomment/admin/tour-steps', function ($steps) {
