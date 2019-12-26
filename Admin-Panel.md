@@ -21,6 +21,10 @@ add_filter('anycomment/admin/tabs', function ($tabs, $active_tab) {
 
 ## Options 
 
+AnyComment is using [Woption microframework](https://github.com/bologer/Woption/) to build options. 
+
+You can read more about it in their [Wiki page](https://github.com/bologer/Woption/wiki).
+
 If you would like to add your own settings you use `AnyCommentOptionManager` class: 
 
 Here is an example: 
