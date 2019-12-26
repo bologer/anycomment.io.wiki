@@ -35,7 +35,7 @@ add_filter('anycomment/admin/tour-steps', function ($steps) {
     ];
 
     return $steps;
-}, 11, 2);
+}, 11, 1);
 ```
 
 ## Options 
