@@ -24,6 +24,21 @@ Available config properties:
 | postId | Post ID for which to load comments | yes |
 | events  | List of events associated with plugin. For full reference see details below. | no  |
 
+## Programmatically Initiate Comments
+
+You may use manager to invoke comments programmatically after page has loaded. 
+
+Here an example how it works: 
+
+```js
+window.AnyComment.Manager.init({
+    root: 'anycomment-root',
+    pageId: 1
+})
+```
+
+TBD
+
 ## Override Default Embed Script 
 You may override default script on the page using `anycomment/client/embed-native-script` filter: 
 
