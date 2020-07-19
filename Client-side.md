@@ -58,16 +58,23 @@ As you can see, we have added `events`, so now we can do something once plugin h
 
 | Event name | Description | Example | 
 |-----|---|---|
-| `init` | Triggered once plugin was loaded.  | init: function() |
-| `onRated` | Triggered when users rates the page.  | onRated: function({value, totalCount}) |
+| `init` | Triggered once plugin was loaded.  | init: function({postId) |
+| `onRated` | Triggered when users rates the page.  | onRated: function({postId, value, totalCount}) |
 | `onLogout` | Triggered when users logs user out. | onLogout: function({userId}) |
 |  - | More to come. |
 
+
+### init
+
+| Property | Description |
+|-----|---|
+| `postId` | Post id for which initiation happened. |
 
 ### onRated
 
 | Property | Description |
 |-----|---|
+| `value` | Post ID for which page was rated. |
 | `value` | Start value user selected, from 1 to 5. |
 | `totalCount` | Total number of stars after reaction.  | 
 
