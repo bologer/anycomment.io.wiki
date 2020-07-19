@@ -37,7 +37,7 @@ window.AnyComment.Manager.init({
 })
 ```
 
-The `Manager` uses the same config definition as the one you push to `AnyComment.WP` (see example above). 
+The `Manager` uses the same config definition as the one you push to `AnyComment.WP` (see introduction part of this documentation). 
 
 ## Override Default Embed Script 
 You may override default script on the page using `anycomment/client/embed-native-script` filter: 
