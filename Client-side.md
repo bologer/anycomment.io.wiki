@@ -56,8 +56,18 @@ As you can see, we have added `events`, so now we can do something once plugin h
 # Events
 
 
-| Event name | Description |
-|-----|---|
+| Event name | Description | Example | 
+|-----|---|---|
 | `init` | Triggered once plugin was loaded.  | init: function() |
+| `onRated` | Triggered when users rates the page.  | onRated: function({value, totalCount}) |
 |  - | More to come. |
+
+
+### onRated
+
+| Property | Description |
+|-----|---|
+| `value` | Start value user selected, from 1 to 5. |
+| `totalCount` | Total number of stars after reaction.  | 
+
 
