@@ -8,6 +8,7 @@ By default plugin starts with the following script:
     AnyComment.WP = AnyComment.WP || [];
     AnyComment.WP.push({
         root: 'anycomment-root',
+        postId: 1,
     });
 </script>
 ```
@@ -20,6 +21,7 @@ Available config properties:
 | Property  |  Description  | Required  |
 |---|---|---|
 | root  | ID of the element to mount comments widget.  | yes |
+| postId | Post ID for which to load comments | yes |
 | events  | List of events associated with plugin. For full reference see details below. | no  |
 
 ## Override Default Embed Script 
