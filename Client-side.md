@@ -31,7 +31,7 @@ You may use manager to invoke comments programmatically after page has loaded.
 Here an example how it works: 
 
 ```js
-window.AnyComment.Manager.launchWith({
+window.AnyComment.Manager.start({
     root: 'anycomment-root',
     pageId: 1
 })
