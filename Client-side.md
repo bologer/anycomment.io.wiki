@@ -60,6 +60,7 @@ As you can see, we have added `events`, so now we can do something once plugin h
 |-----|---|---|
 | `init` | Triggered once plugin was loaded.  | init: function() |
 | `onRated` | Triggered when users rates the page.  | onRated: function({value, totalCount}) |
+| `onLogout` | Triggered when users logs user out. | onLogout: function({userId}) |
 |  - | More to come. |
 
 
@@ -70,4 +71,9 @@ As you can see, we have added `events`, so now we can do something once plugin h
 | `value` | Start value user selected, from 1 to 5. |
 | `totalCount` | Total number of stars after reaction.  | 
 
+### onLogout
+
+| Property | Description |
+|-----|---|
+| `userId` | User id who logged in. |
 
