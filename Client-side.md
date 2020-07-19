@@ -31,11 +31,13 @@ You may use manager to invoke comments programmatically after page has loaded.
 Here an example how it works: 
 
 ```js
-window.AnyComment.Manager.init({
+window.AnyComment.Manager.launchWith({
     root: 'anycomment-root',
     pageId: 1
 })
 ```
+
+This will remount comments into `anycomment-root` for page with ID `1`.
 
 The `Manager` uses the same config definition as the one you push to `AnyComment.WP` (see introduction part of this documentation). 
 
